@@ -1,0 +1,53 @@
+
+.Footer {
+  background-color: black;
+  width: 100vw;
+  text-align: center;
+  padding: 8rem;
+}
+
+.foocon {
+  border: 1px solid goldenrod;
+  width: 80vw;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.foocon h2 {
+  color: goldenrod;
+  font-size: 4rem;
+}
+
+.foocon h5 {
+  color: white;
+}
+
+.foocon #tb {
+  border: 1px solid goldenrod;
+  background-color: black;
+  width: 45vw;
+  border-radius: 5px;
+  padding: 0.5rem;
+  margin: 2rem;
+  color: white;
+}
+
+.mybutton {
+  padding: 0.5rem 1.5rem;
+  background-color: goldenrod;
+  border: none;
+  color: black;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 845px) {
+  .foocon {
+    width: 90vw;
+    margin: 0 auto;
+  }
+
+  .foocon #tb {
+    width: 70vw;
+  }
+}

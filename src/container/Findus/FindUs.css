@@ -1,0 +1,99 @@
+.app__bg {
+  background-color: #0c0c0c;
+  width: 100%;
+}
+
+.app__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  padding: 4rem 2rem;
+}
+
+.section__padding {
+  padding: 4rem 2rem;
+}
+
+.app__wrapper_info {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.app__wrapper-content {
+  margin-top: 1.5rem;
+}
+
+.app__wrapper_img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app__wrapper_img img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+}
+
+.custom__button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  background-color: #dcca87;
+  color: #0c0c0c;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 6px;
+}
+
+.custom__button:hover {
+  background-color: #fff2c4;
+}
+
+/* Typography (reused classes assumed from main style) */
+.headtext__cormorant {
+  font-size: 2.5rem;
+  font-family: 'Cormorant Upright', serif;
+  color: #ffffff;
+}
+
+.p__opensans {
+  font-family: 'Open Sans', sans-serif;
+  color: #aaaaaa;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .app__wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .app__wrapper_info {
+    padding: 0;
+    margin-bottom: 2rem;
+  }
+
+  .app__wrapper_img img {
+    width: 90%;
+  }
+
+  .custom__button {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .headtext__cormorant {
+    font-size: 2rem;
+  }
+
+  .custom__button {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
